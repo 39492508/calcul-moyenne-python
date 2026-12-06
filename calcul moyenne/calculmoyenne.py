@@ -1,3 +1,4 @@
+print ("hello")
 a = float(input("Donner le premier nombre : "))
 b = float(input("Donner le deuxième nombre : "))
 
